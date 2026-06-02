@@ -1,0 +1,9 @@
+flask
+flask-cors
+flask-jwt-extended
+python-dotenv
+werkzeug
+pdfminer.six
+pypdf
+docx2txt
+google-generativeai

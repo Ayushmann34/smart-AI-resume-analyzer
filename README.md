@@ -49,7 +49,7 @@ The project leverages Natural Language Processing (NLP) techniques to extract us
 
 ### Frontend
 
-* React.js
+* react.js
 * HTML5
 * CSS3
 * JavaScript
@@ -80,6 +80,17 @@ smart-AI-resume-analyzer/
 ```
 
 ---
+## My Contributions
+
+- Customized and redesigned the user interface
+- Improved project navigation and workflow
+- Modified frontend components and styling
+- Updated branding, documentation, and project structure
+- Added project screenshots and deployment documentation
+- Tested application functionality and user experience
+
+## Resume Project Description
+Customized and enhanced an AI-powered Resume Analyzer using Streamlit and Python by redesigning the user interface, improving workflow, and integrating ATS-based resume evaluation, skill analysis, and personalized career recommendations.
 
 ## Screenshots
 

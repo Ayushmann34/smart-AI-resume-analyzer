@@ -85,19 +85,19 @@ smart-AI-resume-analyzer/
 
 ### Home Page
 
-![Home] 
+![Home](home.png) 
 
 ### Resume Upload
 
-![Upload] 
+![Upload](upload.png) 
 
 ### Resume Analysis
 
-![Analysis] 
+![Analysis](analysis.png) 
 
 ### Results Dashboard
 
-![Results] 
+![Results](result.png) 
 
 ---
 
